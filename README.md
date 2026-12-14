@@ -1,6 +1,6 @@
-# Checksum Checker
-
 ![GitHub Release Downloads](https://img.shields.io/github/downloads/JDawgTechie/Checksum-Checker/total?color=a855f7&labelColor=1e293b)
+
+# Checksum Checker
 
 Checksum Checker is a free Windows desktop app for calculating file checksums and comparing them with an expected value. It supports CRC32, MD5, SHA-1, SHA-256, SHA-384, and SHA-512.
 
