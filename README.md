@@ -17,12 +17,19 @@ Both Windows x64 builds are available on the [Releases page](https://github.com/
 | Self-contained | Includes .NET. No separate runtime installation is needed. |
 | Requires .NET 10 | Smaller download. Requires the [.NET 10 Windows Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). |
 
-Extract the ZIP, then open `Checksum Checker.exe`. Drag a file onto the window. Enable the hash algorithms you want, then double-click a result to copy it. To check an expected value, copy it to the clipboard and double-click the **Verify** field.
+Extract the ZIP, then open `Checksum Checker.exe`.
+
+## Usage
+
+1. Drag and drop one file onto the window. Checksum Checker calculates values for the enabled algorithms.
+2. Double-click a checksum result to copy its value. Double-click the **File Name** field to copy the file path.
+3. To verify a file, copy the expected checksum from its source, such as the publisher's release page or checksum file.
+4. Double-click the **Verify** field to paste and compare it. A matching result and the **Verify** field turn green.
 
 ## Build from source
 
 On Windows, install Visual Studio with the .NET desktop development workload and the .NET 10 SDK. Open `Checksum Checker.sln` and build in Release configuration. The project publishes both x64 variants under `Checksum Checker/bin/Release`.
 
-## License
+## Licenses
 
 [MIT](LICENSE)
