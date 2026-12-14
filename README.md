@@ -4,6 +4,10 @@
 
 Checksum Checker is a Windows app for calculating and verifying file checksums. It supports CRC32, MD5, SHA-1, SHA-256, SHA-384, and SHA-512.
 
+![Checksum Checker showing six file hashes and a matching SHA-256 result highlighted in green](docs/images/checksum-checker.png)
+
+*Checksum Checker verifying the SHA-256 of its own release ZIP.*
+
 ## Download
 
 Both Windows x64 builds are available on the [Releases page](https://github.com/JDawgTechie/Checksum-Checker/releases/latest).
@@ -13,7 +17,7 @@ Both Windows x64 builds are available on the [Releases page](https://github.com/
 | Self-contained | Includes .NET. No separate runtime installation is needed. |
 | Requires .NET 10 | Smaller download. Requires the [.NET 10 Windows Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). |
 
-Extract the ZIP, then open `Checksum Checker.exe`. Drag a file onto the window. Enable the hash algorithms you want, then click a result to copy it. To check an expected value, copy it to the clipboard and click the **Verify** field.
+Extract the ZIP, then open `Checksum Checker.exe`. Drag a file onto the window. Enable the hash algorithms you want, then double-click a result to copy it. To check an expected value, copy it to the clipboard and double-click the **Verify** field.
 
 ## Build from source
 
