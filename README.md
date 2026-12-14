@@ -2,7 +2,7 @@
 
 # Checksum Checker
 
-Checksum Checker is a free Windows desktop app for calculating file checksums and comparing them with an expected value. It supports CRC32, MD5, SHA-1, SHA-256, SHA-384, and SHA-512.
+Checksum Checker is a Windows app for calculating and verifying file checksums. It supports CRC32, MD5, SHA-1, SHA-256, SHA-384, and SHA-512.
 
 ## Download
 
