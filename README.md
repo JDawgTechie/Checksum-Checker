@@ -26,6 +26,18 @@ Extract the ZIP, then open `Checksum Checker.exe`.
 3. To verify a file, copy the expected checksum from its source, such as the publisher's release page or checksum file.
 4. Double-click the **Verify** field to paste and compare it. A matching result and the **Verify** field turn green.
 
+## Requirements
+
+### Requirements to run the application
+
+- A 64-bit Windows PC running a [version of Windows supported by .NET 10](https://learn.microsoft.com/en-us/dotnet/core/install/windows#supported-versions).
+- For the **Requires .NET 10** build, install the [Microsoft .NET 10 Windows Desktop Runtime for x64](https://dotnet.microsoft.com/download/dotnet/10.0). The **Self-contained** build includes the runtime.
+
+### Requirements to build the application
+
+- Windows with [Visual Studio 2026](https://visualstudio.microsoft.com/) and the **.NET desktop development** workload.
+- The [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0).
+
 ## Build from source
 
 On Windows, install Visual Studio with the .NET desktop development workload and the .NET 10 SDK. Open `Checksum Checker.sln` and build in Release configuration. The project publishes both x64 variants under `Checksum Checker/bin/Release`.
