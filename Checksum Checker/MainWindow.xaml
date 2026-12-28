@@ -237,15 +237,13 @@
                 </ControlTemplate>
             </ScrollViewer.Template>
             <StackPanel>
-                <Border Style="{StaticResource PanelBorder}" Padding="9,10">
-                    <Grid>
-                        <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+                <Border Style="{StaticResource PanelBorder}" Padding="18">
+                    <StackPanel Orientation="Horizontal">
                         <TextBlock Text="Appearance" FontSize="20" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                        <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
-                            <TextBlock x:Name="lblThemeState" Text="Dark" Margin="0,0,14,0" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                            <ToggleButton x:Name="tglTheme" Style="{StaticResource BinarySwitch}" Checked="Theme_Changed" Unchecked="Theme_Changed"/>
-                        </StackPanel>
-                    </Grid>
+                        <TextBlock x:Name="lblThemeState" Text="Dark" Margin="18,0,12,0" FontSize="14" FontWeight="SemiBold" VerticalAlignment="Center"/>
+                        <ToggleButton x:Name="tglTheme" Style="{StaticResource BinarySwitch}" UseLayoutRounding="False" AutomationProperties.Name="Dark mode"
+                                      Checked="Theme_Changed" Unchecked="Theme_Changed" VerticalAlignment="Center"/>
+                    </StackPanel>
                 </Border>
             </StackPanel>
         </ScrollViewer>
